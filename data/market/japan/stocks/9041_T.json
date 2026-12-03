@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Conglomerates",
   "currency": "JPY",
-  "price": 3485.0,
-  "market_cap": 662666936320.0,
-  "per": 10.711213,
-  "forward_per": 12.9780655,
-  "pbr": 1.0402116,
-  "psr": 0.36334884,
+  "price": 3514.0,
+  "market_cap": 668181266432.0,
+  "per": 10.800344,
+  "forward_per": 13.0860615,
+  "pbr": 1.0488676,
+  "psr": 0.36637244,
   "roe": 0.103870004,
   "roa": 0.022739999,
   "profit_margin": 0.03392,
@@ -25,5 +25,5 @@
   "beta": -0.053,
   "fifty_two_week_high": 3739.0,
   "fifty_two_week_low": 2797.0,
-  "_market_data_updated": "2026-12-02T05:20:34.166518+00:00"
+  "_market_data_updated": "2026-12-03T09:45:23.557495+00:00"
 }

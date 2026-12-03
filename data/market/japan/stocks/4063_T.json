@@ -4,12 +4,12 @@
   "sector": "Basic Materials",
   "industry": "Chemicals",
   "currency": "JPY",
-  "price": 6056.0,
-  "market_cap": 10996198408192.0,
-  "per": 22.315573,
-  "forward_per": 18.36654,
-  "pbr": 2.436786,
-  "psr": 4.0574417,
+  "price": 6186.0,
+  "market_cap": 11232246497280.0,
+  "per": 22.794605,
+  "forward_per": 18.760803,
+  "pbr": 2.4890947,
+  "psr": 4.1445403,
   "roe": 0.11748999,
   "roa": 0.07593,
   "profit_margin": 0.1858,
@@ -25,5 +25,5 @@
   "beta": 1.071,
   "fifty_two_week_high": 7930.0,
   "fifty_two_week_low": 4610.0,
-  "_market_data_updated": "2026-12-02T05:18:25.014858+00:00"
+  "_market_data_updated": "2026-12-03T09:43:39.254429+00:00"
 }
