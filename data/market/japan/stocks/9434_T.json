@@ -4,12 +4,12 @@
   "sector": "Communication Services",
   "industry": "Telecom Services",
   "currency": "JPY",
-  "price": 240.8,
-  "market_cap": 11538659278848.0,
-  "per": 20.722893,
-  "forward_per": 20.776531,
-  "pbr": 3.699834,
-  "psr": 1.5516057,
+  "price": 241.0,
+  "market_cap": 11548242214912.0,
+  "per": 20.740103,
+  "forward_per": 20.793787,
+  "pbr": 3.702907,
+  "psr": 1.5528944,
   "roe": 0.14992,
   "roa": 0.03336,
   "profit_margin": 0.07618,
@@ -25,5 +25,5 @@
   "beta": 0.092,
   "fifty_two_week_high": 252.9,
   "fifty_two_week_low": 202.6,
-  "_market_data_updated": "2026-12-07T21:19:41.086876+00:00"
+  "_market_data_updated": "2026-12-08T20:00:23.978867+00:00"
 }
