@@ -4,12 +4,12 @@
   "sector": "Consumer Defensive",
   "industry": "Household & Personal Products",
   "currency": "JPY",
-  "price": 4089.0,
-  "market_cap": 3699555434496.0,
-  "per": 26.483162,
-  "forward_per": 15.809619,
-  "pbr": 3.3541658,
-  "psr": 2.0831957,
+  "price": 4151.0,
+  "market_cap": 3755650580480.0,
+  "per": 27.383074,
+  "forward_per": 16.049334,
+  "pbr": 3.4050238,
+  "psr": 2.1147826,
   "roe": 0.12916,
   "roa": 0.0683,
   "profit_margin": 0.07907,
@@ -25,5 +25,5 @@
   "beta": 0.127,
   "fifty_two_week_high": 4262.0,
   "fifty_two_week_low": 2880.0,
-  "_market_data_updated": "2026-12-11T00:59:01.102813+00:00"
+  "_market_data_updated": "2026-12-12T01:03:37.052683+00:00"
 }

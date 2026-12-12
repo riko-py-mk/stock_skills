@@ -4,12 +4,12 @@
   "sector": "Healthcare",
   "industry": "Medical Instruments & Supplies",
   "currency": "JPY",
-  "price": 24615.0,
-  "market_cap": 8163122216960.0,
-  "per": 29.335701,
-  "forward_per": 36.029507,
-  "pbr": 8.081575,
-  "psr": 8.092355,
+  "price": 24625.0,
+  "market_cap": 8166438862848.0,
+  "per": 29.34727,
+  "forward_per": 36.044147,
+  "pbr": 8.084859,
+  "psr": 8.095642,
   "roe": 0.27731,
   "roa": 0.16783,
   "profit_margin": 0.27987,
@@ -25,5 +25,5 @@
   "beta": 0.65,
   "fifty_two_week_high": 30400.0,
   "fifty_two_week_low": 21575.0,
-  "_market_data_updated": "2026-12-11T01:00:11.389957+00:00"
+  "_market_data_updated": "2026-12-12T01:04:52.358521+00:00"
 }

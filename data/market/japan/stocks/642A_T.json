@@ -4,12 +4,12 @@
   "sector": "Utilities",
   "industry": "Utilities - Independent Power Producers",
   "currency": "JPY",
-  "price": 2006.0,
-  "market_cap": 948392951808.0,
-  "per": 5.8077593,
+  "price": 1980.0,
+  "market_cap": 936100757504.0,
+  "per": 5.7182465,
   "forward_per": null,
-  "pbr": 0.7639431,
-  "psr": 0.41567597,
+  "pbr": 0.7540415,
+  "psr": 0.41028836,
   "roe": 0.14633,
   "roa": 0.02642,
   "profit_margin": 0.07402,
@@ -25,5 +25,5 @@
   "beta": 0.252,
   "fifty_two_week_high": 2233.5,
   "fifty_two_week_low": 1525.0,
-  "_market_data_updated": "2026-12-11T00:59:35.016927+00:00"
+  "_market_data_updated": "2026-12-12T01:04:15.289458+00:00"
 }

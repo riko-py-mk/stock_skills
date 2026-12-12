@@ -4,12 +4,12 @@
   "sector": "Communication Services",
   "industry": "Electronic Gaming & Multimedia",
   "currency": "JPY",
-  "price": 3373.0,
-  "market_cap": 2629431984128.0,
-  "per": 19.58655,
-  "forward_per": 20.166208,
-  "pbr": 3.2971814,
-  "psr": 4.912145,
+  "price": 3366.0,
+  "market_cap": 2623974932480.0,
+  "per": 19.982191,
+  "forward_per": 20.124357,
+  "pbr": 3.2903388,
+  "psr": 4.901951,
   "roe": 0.14238,
   "roa": 0.0668,
   "profit_margin": 0.25379,
@@ -25,5 +25,5 @@
   "beta": 0.571,
   "fifty_two_week_high": 4434.0,
   "fifty_two_week_low": 2110.0,
-  "_market_data_updated": "2026-12-11T00:58:52.325144+00:00"
+  "_market_data_updated": "2026-12-12T01:03:27.389434+00:00"
 }

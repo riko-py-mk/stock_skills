@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Consulting Services",
   "currency": "JPY",
-  "price": 14635.0,
-  "market_cap": 2151111327744.0,
-  "per": 51.853035,
-  "forward_per": 58.483852,
-  "pbr": 21.026665,
-  "psr": 12.449786,
+  "price": 14285.0,
+  "market_cap": 2099666878464.0,
+  "per": 55.00577,
+  "forward_per": 57.085197,
+  "pbr": 20.523806,
+  "psr": 12.152046,
   "roe": 0.41602,
   "roa": 0.26607,
   "profit_margin": 0.24783,
@@ -25,5 +25,5 @@
   "beta": 0.777,
   "fifty_two_week_high": 15735.0,
   "fifty_two_week_low": 3780.0,
-  "_market_data_updated": "2026-12-11T00:59:39.753825+00:00"
+  "_market_data_updated": "2026-12-12T01:04:20.482846+00:00"
 }

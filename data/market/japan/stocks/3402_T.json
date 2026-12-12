@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Textile Manufacturing",
   "currency": "JPY",
-  "price": 1396.5,
-  "market_cap": 2028001296384.0,
-  "per": 18.262064,
-  "forward_per": 20.639963,
-  "pbr": 1.0982909,
-  "psr": 0.73733467,
+  "price": 1389.0,
+  "market_cap": 2017109737472.0,
+  "per": 19.09541,
+  "forward_per": 20.529116,
+  "pbr": 1.0923924,
+  "psr": 0.7333747,
   "roe": 0.06436,
   "roa": 0.03279,
   "profit_margin": 0.04061,
@@ -24,6 +24,6 @@
   "free_cashflow": 154272628736.0,
   "beta": 0.372,
   "fifty_two_week_high": 1529.5,
-  "fifty_two_week_low": 987.1,
-  "_market_data_updated": "2026-12-11T00:58:50.191467+00:00"
+  "fifty_two_week_low": 1002.5,
+  "_market_data_updated": "2026-12-12T01:03:24.956654+00:00"
 }

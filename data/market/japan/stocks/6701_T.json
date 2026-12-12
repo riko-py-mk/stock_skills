@@ -4,12 +4,12 @@
   "sector": "Technology",
   "industry": "Information Technology Services",
   "currency": "JPY",
-  "price": 5369.0,
-  "market_cap": 7126993862656.0,
-  "per": 22.295586,
-  "forward_per": 7.467731,
-  "pbr": 3.1619458,
-  "psr": 1.8920497,
+  "price": 5367.0,
+  "market_cap": 7124338868224.0,
+  "per": 22.733818,
+  "forward_per": 7.464949,
+  "pbr": 3.160768,
+  "psr": 1.8913449,
   "roe": 0.14475,
   "roa": 0.05614,
   "profit_margin": 0.08332,
@@ -25,5 +25,5 @@
   "beta": 0.332,
   "fifty_two_week_high": 6036.0,
   "fifty_two_week_low": 3606.0,
-  "_market_data_updated": "2026-12-11T00:59:42.510337+00:00"
+  "_market_data_updated": "2026-12-12T01:04:23.458722+00:00"
 }

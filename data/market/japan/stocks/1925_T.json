@@ -4,12 +4,12 @@
   "sector": "Real Estate",
   "industry": "Real Estate - Development",
   "currency": "JPY",
-  "price": 2307.0,
-  "market_cap": 2858556588032.0,
-  "per": 9.941395,
-  "forward_per": 4.901107,
-  "pbr": 0.95768064,
-  "psr": 0.4879271,
+  "price": 2317.5,
+  "market_cap": 2871566794752.0,
+  "per": 9.947633,
+  "forward_per": 4.9234138,
+  "pbr": 0.96203935,
+  "psr": 0.49014783,
   "roe": 0.12825,
   "roa": 0.04891,
   "profit_margin": 0.06196,
@@ -25,5 +25,5 @@
   "beta": 0.304,
   "fifty_two_week_high": 2902.5,
   "fifty_two_week_low": 2040.5,
-  "_market_data_updated": "2026-12-11T00:58:35.865471+00:00"
+  "_market_data_updated": "2026-12-12T01:03:10.094967+00:00"
 }

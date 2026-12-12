@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Electrical Equipment & Parts",
   "currency": "JPY",
-  "price": 4756.0,
-  "market_cap": 9660685877248.0,
-  "per": 18.950472,
-  "forward_per": 28.799807,
-  "pbr": 2.0730402,
-  "psr": 1.5365176,
+  "price": 4735.0,
+  "market_cap": 9618028756992.0,
+  "per": 19.305256,
+  "forward_per": 28.672642,
+  "pbr": 2.0638866,
+  "psr": 1.5297331,
   "roe": 0.120979995,
   "roa": 0.04871,
   "profit_margin": 0.08197,
@@ -25,5 +25,5 @@
   "beta": 0.773,
   "fifty_two_week_high": 6686.0,
   "fifty_two_week_low": 4319.0,
-  "_market_data_updated": "2026-12-11T00:59:38.421717+00:00"
+  "_market_data_updated": "2026-12-12T01:04:19.005188+00:00"
 }

@@ -4,12 +4,12 @@
   "sector": "Utilities",
   "industry": "Utilities - Regulated Electric",
   "currency": "JPY",
-  "price": 2658.0,
-  "market_cap": 2961564762112.0,
-  "per": 8.957336,
-  "forward_per": 8.090586,
-  "pbr": 0.8185753,
-  "psr": 0.6913687,
+  "price": 2635.5,
+  "market_cap": 2936495144960.0,
+  "per": 9.006253,
+  "forward_per": 8.022099,
+  "pbr": 0.81164604,
+  "psr": 0.68551624,
   "roe": 0.094799995,
   "roa": 0.0156,
   "profit_margin": 0.07706,
@@ -25,5 +25,5 @@
   "beta": 0.224,
   "fifty_two_week_high": 3053.0,
   "fifty_two_week_low": 2183.5,
-  "_market_data_updated": "2026-12-11T01:00:58.367883+00:00"
+  "_market_data_updated": "2026-12-12T01:05:43.297932+00:00"
 }

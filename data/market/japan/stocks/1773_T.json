@@ -5,11 +5,11 @@
   "industry": "Utilities - Diversified",
   "currency": "JPY",
   "price": 73.0,
-  "market_cap": 856810323968.0,
+  "market_cap": 856822448128.0,
   "per": 15.466103,
   "forward_per": null,
   "pbr": 1.1465633,
-  "psr": 25.028708,
+  "psr": 25.029062,
   "roe": 0.097600006,
   "roa": 0.03716,
   "profit_margin": 0.04251,
@@ -25,5 +25,5 @@
   "beta": 0.343,
   "fifty_two_week_high": 103.0,
   "fifty_two_week_low": 64.0,
-  "_market_data_updated": "2026-12-11T00:58:30.922169+00:00"
+  "_market_data_updated": "2026-12-12T01:03:04.806590+00:00"
 }

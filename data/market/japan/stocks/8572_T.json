@@ -4,12 +4,12 @@
   "sector": "Financial Services",
   "industry": "Credit Services",
   "currency": "JPY",
-  "price": 435.0,
-  "market_cap": 681477013504.0,
-  "per": 10.439165,
-  "forward_per": 9.493671,
-  "pbr": 0.92870927,
-  "psr": 1.9415963,
+  "price": 431.2,
+  "market_cap": 675523919872.0,
+  "per": 10.37037,
+  "forward_per": 9.410738,
+  "pbr": 0.9205965,
+  "psr": 1.9246353,
   "roe": 0.09237,
   "roa": 0.04447,
   "profit_margin": 0.18603,
@@ -25,5 +25,5 @@
   "beta": 0.376,
   "fifty_two_week_high": 539.9,
   "fifty_two_week_low": 430.5,
-  "_market_data_updated": "2026-12-11T01:00:33.561463+00:00"
+  "_market_data_updated": "2026-12-12T01:05:16.271510+00:00"
 }
