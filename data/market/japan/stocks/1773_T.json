@@ -5,17 +5,17 @@
   "industry": "Utilities - Diversified",
   "currency": "JPY",
   "price": 72.0,
-  "market_cap": 845085147136.0,
+  "market_cap": 845087047680.0,
   "per": 15.254238,
   "forward_per": null,
   "pbr": 1.1308569,
-  "psr": 24.686197,
+  "psr": 24.686255,
   "roe": 0.097600006,
   "roa": 0.03716,
   "profit_margin": 0.04251,
   "operating_margin": 0.17784001,
   "dividend_yield": 0.032400000000000005,
-  "dividend_yield_trailing": 0.0008450704,
+  "dividend_yield_trailing": 0.0008333333,
   "payout_ratio": 0.4971,
   "revenue_growth": 0.341,
   "earnings_growth": 0.068,
@@ -25,5 +25,5 @@
   "beta": 0.343,
   "fifty_two_week_high": 103.0,
   "fifty_two_week_low": 64.0,
-  "_market_data_updated": "2026-12-15T04:20:50.017421+00:00"
+  "_market_data_updated": "2026-12-16T03:23:56.551455+00:00"
 }
