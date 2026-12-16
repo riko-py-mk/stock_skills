@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "currency": "JPY",
-  "price": 12115.0,
-  "market_cap": 1896186249216.0,
-  "per": 35.38983,
-  "forward_per": 38.42738,
-  "pbr": 5.237954,
-  "psr": 1.4149725,
+  "price": 12070.0,
+  "market_cap": 1889143095296.0,
+  "per": 35.375145,
+  "forward_per": 38.284645,
+  "pbr": 5.218498,
+  "psr": 1.4097168,
   "roe": 0.18315001,
   "roa": 0.06531,
   "profit_margin": 0.042540003,
@@ -25,5 +25,5 @@
   "beta": -0.086,
   "fifty_two_week_high": 14100.0,
   "fifty_two_week_low": 7381.0,
-  "_market_data_updated": "2026-12-16T03:25:43.876019+00:00"
+  "_market_data_updated": "2026-12-16T18:37:08.572051+00:00"
 }

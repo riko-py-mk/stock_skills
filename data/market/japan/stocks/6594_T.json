@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Specialty Industrial Machinery",
   "currency": "JPY",
-  "price": 1870.0,
-  "market_cap": 2146719367168.0,
+  "price": 1880.0,
+  "market_cap": 2158199046144.0,
   "per": null,
-  "forward_per": 9.864429,
-  "pbr": 2.6991918,
-  "psr": 0.79252607,
+  "forward_per": 9.917181,
+  "pbr": 2.713626,
+  "psr": 0.79676414,
   "roe": -0.61326003,
   "roa": 0.01951,
   "profit_margin": -0.20844999,
@@ -25,5 +25,5 @@
   "beta": 1.152,
   "fifty_two_week_high": 2941.0,
   "fifty_two_week_low": 1525.0,
-  "_market_data_updated": "2026-12-16T03:25:15.248373+00:00"
+  "_market_data_updated": "2026-12-16T18:36:45.198154+00:00"
 }

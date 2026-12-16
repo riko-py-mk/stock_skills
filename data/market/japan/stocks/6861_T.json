@@ -4,12 +4,12 @@
   "sector": "Technology",
   "industry": "Scientific & Technical Instruments",
   "currency": "JPY",
-  "price": 14315.0,
-  "market_cap": 17407589482496.0,
-  "per": 32.393475,
-  "forward_per": 7.6657796,
-  "pbr": 4.685269,
-  "psr": 12.805461,
+  "price": 14485.0,
+  "market_cap": 17614315192320.0,
+  "per": 32.294384,
+  "forward_per": 7.7568154,
+  "pbr": 4.740909,
+  "psr": 12.957534,
   "roe": 0.15583,
   "roa": 0.12358,
   "profit_margin": 0.40011,
@@ -25,5 +25,5 @@
   "beta": 1.054,
   "fifty_two_week_high": 17584.0,
   "fifty_two_week_low": 10310.0,
-  "_market_data_updated": "2026-12-16T03:25:22.270043+00:00"
+  "_market_data_updated": "2026-12-16T18:36:50.741233+00:00"
 }

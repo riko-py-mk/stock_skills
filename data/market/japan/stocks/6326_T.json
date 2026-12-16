@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Farm & Heavy Construction Machinery",
   "currency": "JPY",
-  "price": 2366.5,
-  "market_cap": 2665607331840.0,
-  "per": 9.993666,
-  "forward_per": 12.023676,
-  "pbr": 0.9677258,
-  "psr": 0.8095457,
+  "price": 2383.0,
+  "market_cap": 2684192817152.0,
+  "per": 10.063344,
+  "forward_per": 12.107509,
+  "pbr": 0.9744731,
+  "psr": 0.81519014,
   "roe": 0.10293999,
   "roa": 0.03703,
   "profit_margin": 0.081920005,
@@ -25,5 +25,5 @@
   "beta": 0.876,
   "fifty_two_week_high": 3268.0,
   "fifty_two_week_low": 2191.0,
-  "_market_data_updated": "2026-12-16T03:25:05.919089+00:00"
+  "_market_data_updated": "2026-12-16T18:36:37.875039+00:00"
 }

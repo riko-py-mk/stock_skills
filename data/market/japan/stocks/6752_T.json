@@ -4,12 +4,12 @@
   "sector": "Technology",
   "industry": "Consumer Electronics",
   "currency": "JPY",
-  "price": 2823.0,
-  "market_cap": 6591990464512.0,
-  "per": 20.7421,
-  "forward_per": 16.71898,
-  "pbr": 1.2282853,
-  "psr": 0.7922336,
+  "price": 2854.5,
+  "market_cap": 6665546498048.0,
+  "per": 20.567045,
+  "forward_per": 16.905537,
+  "pbr": 1.2419909,
+  "psr": 0.8010737,
   "roe": 0.06515,
   "roa": 0.04119,
   "profit_margin": 0.03895,
@@ -25,5 +25,5 @@
   "beta": 0.907,
   "fifty_two_week_high": 4982.0,
   "fifty_two_week_low": 1940.5,
-  "_market_data_updated": "2026-12-16T03:25:19.119760+00:00"
+  "_market_data_updated": "2026-12-16T18:36:48.282639+00:00"
 }

@@ -4,12 +4,12 @@
   "sector": "Technology",
   "industry": "Electronic Components",
   "currency": "JPY",
-  "price": 4779.0,
-  "market_cap": 939691868160.0,
-  "per": 17.348532,
-  "forward_per": 17.630133,
-  "pbr": 1.1232456,
-  "psr": 1.1758392,
+  "price": 4875.0,
+  "market_cap": 958568267776.0,
+  "per": 17.577068,
+  "forward_per": 17.984283,
+  "pbr": 1.1458093,
+  "psr": 1.1994592,
   "roe": 0.06363,
   "roa": 0.03727,
   "profit_margin": 0.05863,
@@ -25,5 +25,5 @@
   "beta": 1.25,
   "fifty_two_week_high": 7245.0,
   "fifty_two_week_low": 3832.0,
-  "_market_data_updated": "2026-12-16T03:25:16.015428+00:00"
+  "_market_data_updated": "2026-12-16T18:36:45.805076+00:00"
 }

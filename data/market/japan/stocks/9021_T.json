@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Railroads",
   "currency": "JPY",
-  "price": 3289.0,
-  "market_cap": 1496959811584.0,
-  "per": 13.35255,
-  "forward_per": 13.932308,
-  "pbr": 1.1866788,
-  "psr": 0.80773973,
+  "price": 3238.0,
+  "market_cap": 1473747615744.0,
+  "per": 12.988367,
+  "forward_per": 13.71627,
+  "pbr": 1.1682777,
+  "psr": 0.7952147,
   "roe": 0.0896,
   "roa": 0.03043,
   "profit_margin": 0.06179,
@@ -25,5 +25,5 @@
   "beta": 0.01,
   "fifty_two_week_high": 3528.0,
   "fifty_two_week_low": 2453.0,
-  "_market_data_updated": "2026-12-16T03:26:25.699123+00:00"
+  "_market_data_updated": "2026-12-16T18:37:41.753922+00:00"
 }

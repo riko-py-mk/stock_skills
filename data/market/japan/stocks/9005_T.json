@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Department Stores",
   "currency": "JPY",
-  "price": 1567.0,
-  "market_cap": 875463770112.0,
-  "per": 10.004469,
-  "forward_per": 13.648637,
-  "pbr": 0.9213279,
-  "psr": 0.79060066,
+  "price": 1561.0,
+  "market_cap": 872111669248.0,
+  "per": 9.966162,
+  "forward_per": 13.596377,
+  "pbr": 0.9178001,
+  "psr": 0.7875735,
   "roe": 0.094289996,
   "roa": 0.02153,
   "profit_margin": 0.080649994,
@@ -25,5 +25,5 @@
   "beta": 0.154,
   "fifty_two_week_high": 2011.0,
   "fifty_two_week_low": 1511.5,
-  "_market_data_updated": "2026-12-16T03:26:24.183619+00:00"
+  "_market_data_updated": "2026-12-16T18:37:40.527486+00:00"
 }

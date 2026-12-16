@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Leisure",
   "currency": "JPY",
-  "price": 3526.0,
-  "market_cap": 5727669714944.0,
-  "per": 42.687653,
-  "forward_per": 40.320183,
-  "pbr": 5.0334473,
-  "psr": 7.770631,
+  "price": 3522.0,
+  "market_cap": 5721172213760.0,
+  "per": 44.185173,
+  "forward_per": 40.274445,
+  "pbr": 5.027737,
+  "psr": 7.761816,
   "roe": 0.1244,
   "roa": 0.07295,
   "profit_margin": 0.18377,
@@ -25,5 +25,5 @@
   "beta": 0.3,
   "fifty_two_week_high": 3992.0,
   "fifty_two_week_low": 2103.0,
-  "_market_data_updated": "2026-12-16T03:24:38.882003+00:00"
+  "_market_data_updated": "2026-12-16T18:36:16.206694+00:00"
 }

@@ -4,12 +4,12 @@
   "sector": "Financial Services",
   "industry": "Banks - Regional",
   "currency": "JPY",
-  "price": 2150.0,
-  "market_cap": 5879141236736.0,
-  "per": 14.124293,
-  "forward_per": 17.27185,
-  "pbr": 0.5941999,
-  "psr": 0.51006955,
+  "price": 2145.0,
+  "market_cap": 5865468854272.0,
+  "per": 13.844069,
+  "forward_per": 17.231684,
+  "pbr": 0.592818,
+  "psr": 0.50888336,
   "roe": 0.0539,
   "roa": 0.00308,
   "profit_margin": 0.04027,
@@ -25,5 +25,5 @@
   "beta": 0.226,
   "fifty_two_week_high": 2603.0,
   "fifty_two_week_low": 1586.5,
-  "_market_data_updated": "2026-12-16T03:25:02.886436+00:00"
+  "_market_data_updated": "2026-12-16T18:36:35.374402+00:00"
 }

@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Auto Parts",
   "currency": "JPY",
-  "price": 7557.0,
-  "market_cap": 1192096956416.0,
-  "per": 8.884421,
-  "forward_per": 14.478953,
-  "pbr": 1.0886915,
-  "psr": 0.899943,
+  "price": 7576.0,
+  "market_cap": 1195094179840.0,
+  "per": 8.815555,
+  "forward_per": 14.515357,
+  "pbr": 1.0914286,
+  "psr": 0.9022057,
   "roe": 0.13427,
   "roa": 0.06701,
   "profit_margin": 0.10213,
@@ -25,5 +25,5 @@
   "beta": 0.58,
   "fifty_two_week_high": 8291.0,
   "fifty_two_week_low": 5713.0,
-  "_market_data_updated": "2026-12-16T03:24:45.893221+00:00"
+  "_market_data_updated": "2026-12-16T18:36:21.774722+00:00"
 }

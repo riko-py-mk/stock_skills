@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Business Equipment & Supplies",
   "currency": "JPY",
-  "price": 4347.0,
-  "market_cap": 1068143738880.0,
-  "per": 11.102314,
-  "forward_per": 18.34874,
-  "pbr": 1.3304127,
-  "psr": 1.1151472,
+  "price": 4413.0,
+  "market_cap": 1084361211904.0,
+  "per": 11.270879,
+  "forward_per": 18.627327,
+  "pbr": 1.3506123,
+  "psr": 1.1320783,
   "roe": 0.12884,
   "roa": 0.07908,
   "profit_margin": 0.11576,
@@ -25,5 +25,5 @@
   "beta": 0.284,
   "fifty_two_week_high": 5061.0,
   "fifty_two_week_low": 2810.0,
-  "_market_data_updated": "2026-12-16T03:25:09.000266+00:00"
+  "_market_data_updated": "2026-12-16T18:36:40.310515+00:00"
 }

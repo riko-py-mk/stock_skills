@@ -4,12 +4,12 @@
   "sector": "Communication Services",
   "industry": "Internet Content & Information",
   "currency": "JPY",
-  "price": 16790.0,
-  "market_cap": 23302219235328.0,
-  "per": 35.802628,
-  "forward_per": 55.48029,
-  "pbr": 12.7265415,
-  "psr": 5.762506,
+  "price": 16800.0,
+  "market_cap": 23316096090112.0,
+  "per": 35.825478,
+  "forward_per": 55.513332,
+  "pbr": 12.734121,
+  "psr": 5.765938,
   "roe": 0.39708,
   "roa": 0.19681999,
   "profit_margin": 0.16326,
@@ -25,5 +25,5 @@
   "beta": 0.965,
   "fifty_two_week_high": 19560.0,
   "fifty_two_week_low": 6040.0,
-  "_market_data_updated": "2026-12-16T03:25:01.378031+00:00"
+  "_market_data_updated": "2026-12-16T18:36:34.131285+00:00"
 }

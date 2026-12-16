@@ -4,12 +4,12 @@
   "sector": "Basic Materials",
   "industry": "Steel",
   "currency": "JPY",
-  "price": 672.0,
-  "market_cap": 3512054579200.0,
-  "per": 9.740542,
-  "forward_per": 1.2043443,
-  "pbr": 0.60654473,
-  "psr": 0.31158102,
+  "price": 670.3,
+  "market_cap": 3503169994752.0,
+  "per": 9.715901,
+  "forward_per": 1.2012975,
+  "pbr": 0.6050103,
+  "psr": 0.3107928,
   "roe": 0.0708,
   "roa": 0.02017,
   "profit_margin": 0.03491,
@@ -25,5 +25,5 @@
   "beta": 0.552,
   "fifty_two_week_high": 718.5,
   "fifty_two_week_low": 530.5,
-  "_market_data_updated": "2026-12-16T03:24:49.769098+00:00"
+  "_market_data_updated": "2026-12-16T18:36:24.839806+00:00"
 }

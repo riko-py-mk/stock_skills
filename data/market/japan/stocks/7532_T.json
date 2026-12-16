@@ -4,12 +4,12 @@
   "sector": "Consumer Defensive",
   "industry": "Discount Stores",
   "currency": "JPY",
-  "price": 748.0,
-  "market_cap": 2237150527488.0,
-  "per": 20.555098,
-  "forward_per": 4.221457,
-  "pbr": 3.0505087,
-  "psr": 0.88731444,
+  "price": 744.3,
+  "market_cap": 2226084380672.0,
+  "per": 20.47593,
+  "forward_per": 4.2005754,
+  "pbr": 3.0354192,
+  "psr": 0.88292533,
   "roe": 0.15782,
   "roa": 0.07059,
   "profit_margin": 0.0,
@@ -25,5 +25,5 @@
   "beta": null,
   "fifty_two_week_high": 1067.0,
   "fifty_two_week_low": 673.1,
-  "_market_data_updated": "2026-12-16T03:25:43.114751+00:00"
+  "_market_data_updated": "2026-12-16T18:37:07.961498+00:00"
 }

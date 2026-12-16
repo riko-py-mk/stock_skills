@@ -4,12 +4,12 @@
   "sector": "Consumer Defensive",
   "industry": "Packaged Foods",
   "currency": "JPY",
-  "price": 4072.0,
-  "market_cap": 3864032182272.0,
-  "per": 25.168428,
-  "forward_per": 17.541895,
-  "pbr": 5.062271,
-  "psr": 2.3055086,
+  "price": 4143.0,
+  "market_cap": 3931406073856.0,
+  "per": 25.424978,
+  "forward_per": 17.847757,
+  "pbr": 5.150538,
+  "psr": 2.3457077,
   "roe": 0.20579,
   "roa": 0.06286,
   "profit_margin": 0.09352,
@@ -25,5 +25,5 @@
   "beta": 0.456,
   "fifty_two_week_high": 6340.0,
   "fifty_two_week_low": 3270.0,
-  "_market_data_updated": "2026-12-16T03:24:09.898037+00:00"
+  "_market_data_updated": "2026-12-16T18:35:53.870900+00:00"
 }

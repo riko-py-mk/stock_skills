@@ -4,12 +4,12 @@
   "sector": "Technology",
   "industry": "Semiconductor Equipment & Materials",
   "currency": "JPY",
-  "price": 43840.0,
-  "market_cap": 4756965687296.0,
-  "per": 29.811974,
-  "forward_per": 32.21303,
-  "pbr": 7.567929,
-  "psr": 9.525171,
+  "price": 44730.0,
+  "market_cap": 4853536915456.0,
+  "per": 30.417604,
+  "forward_per": 32.86699,
+  "pbr": 7.721566,
+  "psr": 9.718541,
   "roe": 0.27926,
   "roa": 0.18783002,
   "profit_margin": 0.32033002,
@@ -25,5 +25,5 @@
   "beta": 1.104,
   "fifty_two_week_high": 91680.0,
   "fifty_two_week_low": 37210.0,
-  "_market_data_updated": "2026-12-16T03:25:02.138132+00:00"
+  "_market_data_updated": "2026-12-16T18:36:34.734208+00:00"
 }

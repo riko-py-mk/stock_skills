@@ -4,12 +4,12 @@
   "sector": "Financial Services",
   "industry": "Insurance - Life",
   "currency": "JPY",
-  "price": 1663.0,
-  "market_cap": 5992772796416.0,
-  "per": 11.948557,
-  "forward_per": 4.4960527,
-  "pbr": 1.351291,
-  "psr": 0.51871896,
+  "price": 1664.0,
+  "market_cap": 5996376752128.0,
+  "per": 11.770532,
+  "forward_per": 4.4987564,
+  "pbr": 1.3521035,
+  "psr": 0.51903087,
   "roe": 0.12314,
   "roa": 0.01274,
   "profit_margin": 0.04421,
@@ -25,5 +25,5 @@
   "beta": 0.296,
   "fifty_two_week_high": 1959.0,
   "fifty_two_week_low": 1274.0,
-  "_market_data_updated": "2026-12-16T03:26:17.973567+00:00"
+  "_market_data_updated": "2026-12-16T18:37:35.624720+00:00"
 }

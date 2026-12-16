@@ -4,12 +4,12 @@
   "sector": "Healthcare",
   "industry": "Drug Manufacturers - Specialty & Generic",
   "currency": "JPY",
-  "price": 6958.0,
-  "market_cap": 11115050303488.0,
-  "per": 317.427,
-  "forward_per": 13.423162,
-  "pbr": 1.4987556,
-  "psr": 2.3683128,
+  "price": 6858.0,
+  "market_cap": 10955304992768.0,
+  "per": 307.25806,
+  "forward_per": 13.230246,
+  "pbr": 1.4772155,
+  "psr": 2.3342755,
   "roe": 0.00564,
   "roa": 0.03266,
   "profit_margin": 0.0086900005,
@@ -25,5 +25,5 @@
   "beta": 0.053,
   "fifty_two_week_high": 7499.0,
   "fifty_two_week_low": 4472.0,
-  "_market_data_updated": "2026-12-16T03:24:32.000204+00:00"
+  "_market_data_updated": "2026-12-16T18:36:10.662527+00:00"
 }

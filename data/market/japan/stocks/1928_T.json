@@ -4,12 +4,12 @@
   "sector": "Consumer Cyclical",
   "industry": "Residential Construction",
   "currency": "JPY",
-  "price": 3212.0,
-  "market_cap": 2082671689728.0,
-  "per": 8.527811,
-  "forward_per": 8.509511,
-  "pbr": 0.95082784,
-  "psr": 0.49000534,
+  "price": 3199.0,
+  "market_cap": 2074242449408.0,
+  "per": 8.380268,
+  "forward_per": 8.47507,
+  "pbr": 0.9469795,
+  "psr": 0.48802215,
   "roe": 0.120340005,
   "roa": 0.049439996,
   "profit_margin": 0.05824,
@@ -25,5 +25,5 @@
   "beta": 0.287,
   "fifty_two_week_high": 3832.0,
   "fifty_two_week_low": 3181.0,
-  "_market_data_updated": "2026-12-16T03:24:02.828293+00:00"
+  "_market_data_updated": "2026-12-16T18:35:48.352559+00:00"
 }

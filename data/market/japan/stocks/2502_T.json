@@ -4,12 +4,12 @@
   "sector": "Consumer Defensive",
   "industry": "Beverages - Brewers",
   "currency": "JPY",
-  "price": 1805.0,
-  "market_cap": 2640105439232.0,
-  "per": 14.947002,
-  "forward_per": 12.616201,
-  "pbr": 0.8524593,
-  "psr": 0.86603624,
+  "price": 1794.5,
+  "market_cap": 2624747470848.0,
+  "per": 14.733169,
+  "forward_per": 12.54281,
+  "pbr": 0.84750044,
+  "psr": 0.86099833,
   "roe": 0.06079,
   "roa": 0.03096,
   "profit_margin": 0.05849,
@@ -25,5 +25,5 @@
   "beta": 0.093,
   "fifty_two_week_high": 1856.5,
   "fifty_two_week_low": 1452.5,
-  "_market_data_updated": "2026-12-16T03:24:05.894432+00:00"
+  "_market_data_updated": "2026-12-16T18:35:50.811385+00:00"
 }
