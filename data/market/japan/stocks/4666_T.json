@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Infrastructure Operations",
   "currency": "JPY",
-  "price": 1806.0,
-  "market_cap": 308340490240.0,
-  "per": 9.840889,
-  "forward_per": 12.738943,
-  "pbr": 2.6707287,
-  "psr": 0.75037354,
+  "price": 1812.0,
+  "market_cap": 309364883456.0,
+  "per": 9.873583,
+  "forward_per": 12.781265,
+  "pbr": 2.6796014,
+  "psr": 0.7528665,
   "roe": 0.31798,
   "roa": 0.07451,
   "profit_margin": 0.08266,
@@ -25,5 +25,5 @@
   "beta": 0.27,
   "fifty_two_week_high": 2331.0,
   "fifty_two_week_low": 1696.0,
-  "_market_data_updated": "2026-12-17T14:49:25.714898+00:00"
+  "_market_data_updated": "2026-12-18T14:38:17.138062+00:00"
 }
