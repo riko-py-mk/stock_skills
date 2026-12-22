@@ -4,12 +4,12 @@
   "sector": "Utilities",
   "industry": "Utilities - Regulated Gas",
   "currency": "JPY",
-  "price": 5980.0,
-  "market_cap": 2234574176256.0,
-  "per": 18.390379,
-  "forward_per": 20.444445,
-  "pbr": 1.2233049,
-  "psr": 1.0658827,
+  "price": 6138.0,
+  "market_cap": 2293614772224.0,
+  "per": 19.095322,
+  "forward_per": 20.984615,
+  "pbr": 1.2556263,
+  "psr": 1.0940448,
   "roe": 0.06929,
   "roa": 0.02706,
   "profit_margin": 0.05939,
@@ -25,5 +25,5 @@
   "beta": -0.192,
   "fifty_two_week_high": 6828.0,
   "fifty_two_week_low": 5236.0,
-  "_market_data_updated": "2026-12-21T17:31:10.103345+00:00"
+  "_market_data_updated": "2026-12-22T15:32:15.823791+00:00"
 }
