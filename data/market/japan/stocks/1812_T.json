@@ -4,12 +4,12 @@
   "sector": "Industrials",
   "industry": "Engineering & Construction",
   "currency": "JPY",
-  "price": 5068.0,
-  "market_cap": 2335119245312.0,
-  "per": 13.957587,
-  "forward_per": 19.01546,
-  "pbr": 1.6639225,
-  "psr": 0.77111,
+  "price": 5030.0,
+  "market_cap": 2317610647552.0,
+  "per": 13.852933,
+  "forward_per": 18.87288,
+  "pbr": 1.6514463,
+  "psr": 0.7653282,
   "roe": 0.12706,
   "roa": 0.04225,
   "profit_margin": 0.05658,
@@ -25,5 +25,5 @@
   "beta": 0.328,
   "fifty_two_week_high": 8040.0,
   "fifty_two_week_low": 4386.0,
-  "_market_data_updated": "2026-12-24T15:20:06.644102+00:00"
+  "_market_data_updated": "2026-12-25T15:24:54.754305+00:00"
 }
