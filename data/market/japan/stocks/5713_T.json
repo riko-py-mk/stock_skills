@@ -4,12 +4,12 @@
   "sector": "Basic Materials",
   "industry": "Other Industrial Metals & Mining",
   "currency": "JPY",
-  "price": 6149.0,
-  "market_cap": 1623130636288.0,
-  "per": 7.8188777,
-  "forward_per": 15.121855,
-  "pbr": 0.7694453,
-  "psr": 0.8058234,
+  "price": 6113.0,
+  "market_cap": 1613627916288.0,
+  "per": 7.7731013,
+  "forward_per": 15.033322,
+  "pbr": 0.7649405,
+  "psr": 0.8011057,
   "roe": 0.10702,
   "roa": 0.042740002,
   "profit_margin": 0.105459996,
@@ -25,5 +25,5 @@
   "beta": 1.414,
   "fifty_two_week_high": 13300.0,
   "fifty_two_week_low": 5198.0,
-  "_market_data_updated": "2026-12-25T15:25:41.254423+00:00"
+  "_market_data_updated": "2026-12-28T18:26:47.342927+00:00"
 }
