@@ -4,17 +4,17 @@
   "sector": "Technology",
   "industry": "Electronic Components",
   "currency": "JPY",
-  "price": 2817.0,
-  "market_cap": 531298549760.0,
+  "price": 2801.5,
+  "market_cap": 528375185408.0,
   "per": null,
   "forward_per": null,
-  "pbr": 0.70802695,
+  "pbr": 0.7041312,
   "psr": null,
   "roe": null,
   "roa": null,
   "profit_margin": 0.0,
   "operating_margin": 0.0,
-  "dividend_yield": 0.0254,
+  "dividend_yield": 0.0248,
   "dividend_yield_trailing": 0.0,
   "payout_ratio": null,
   "revenue_growth": null,
@@ -25,5 +25,5 @@
   "beta": null,
   "fifty_two_week_high": 3067.0,
   "fifty_two_week_low": 2588.5,
-  "_market_data_updated": "2026-12-29T16:10:16.951767+00:00"
+  "_market_data_updated": "2026-12-30T15:44:21.953073+00:00"
 }
