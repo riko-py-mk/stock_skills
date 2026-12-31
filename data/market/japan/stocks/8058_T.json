@@ -14,7 +14,7 @@
   "roa": 0.01739,
   "profit_margin": 0.05145,
   "operating_margin": 0.030769998,
-  "dividend_yield": 0.024300000000000002,
+  "dividend_yield": 0.0239,
   "dividend_yield_trailing": 0.022534668,
   "payout_ratio": 0.4082,
   "revenue_growth": 0.183,
@@ -25,5 +25,5 @@
   "beta": 0.48,
   "fifty_two_week_high": 6012.0,
   "fifty_two_week_low": 3586.0,
-  "_market_data_updated": "2026-12-30T15:45:07.934558+00:00"
+  "_market_data_updated": "2026-12-31T15:57:52.706719+00:00"
 }

@@ -6,7 +6,7 @@
   "currency": "JPY",
   "price": 43360.0,
   "market_cap": 1901417463808.0,
-  "per": 12.837366,
+  "per": 12.819678,
   "forward_per": 19.414692,
   "pbr": 1.4343982,
   "psr": 2.3945332,
@@ -25,5 +25,5 @@
   "beta": 0.256,
   "fifty_two_week_high": 45950.0,
   "fifty_two_week_low": 33190.0,
-  "_market_data_updated": "2026-12-30T15:45:41.954258+00:00"
+  "_market_data_updated": "2026-12-31T15:58:31.138809+00:00"
 }

@@ -6,7 +6,7 @@
   "currency": "JPY",
   "price": 4485.0,
   "market_cap": 4247960158208.0,
-  "per": 8.034179,
+  "per": 7.9819894,
   "forward_per": 10.564874,
   "pbr": 0.798675,
   "psr": 2.085393,
@@ -14,7 +14,7 @@
   "roa": 0.04792,
   "profit_margin": 0.26666,
   "operating_margin": 0.40417,
-  "dividend_yield": 0.77,
+  "dividend_yield": 0.76,
   "dividend_yield_trailing": 0.007434107,
   "payout_ratio": 0.0587,
   "revenue_growth": 0.032,
@@ -25,5 +25,5 @@
   "beta": 0.154,
   "fifty_two_week_high": 4830.0,
   "fifty_two_week_low": 3202.0,
-  "_market_data_updated": "2026-12-30T15:45:32.802715+00:00"
+  "_market_data_updated": "2026-12-31T15:58:20.847449+00:00"
 }
