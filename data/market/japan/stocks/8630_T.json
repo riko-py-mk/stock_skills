@@ -7,7 +7,7 @@
   "price": 7467.0,
   "market_cap": 6565359779840.0,
   "per": 73.494095,
-  "forward_per": 27.354654,
+  "forward_per": 12.145282,
   "pbr": 1.2318869,
   "psr": 0.99951047,
   "roe": 0.09663,
@@ -25,5 +25,5 @@
   "beta": 0.129,
   "fifty_two_week_high": 7473.0,
   "fifty_two_week_low": 5149.0,
-  "_market_data_updated": "2026-12-31T15:58:09.544372+00:00"
+  "_market_data_updated": "2027-01-01T16:19:42.058918+00:00"
 }
